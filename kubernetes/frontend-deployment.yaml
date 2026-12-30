@@ -15,6 +15,6 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: shibilbasith2001/shoplite-frontend:v1
+          image: sawhant/shoplite-frontend:v2
           ports:
             - containerPort: 80

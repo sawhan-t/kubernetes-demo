@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: shibilbasith2001/shoplite-backend:v1
+          image: sawhant/shoplite-backend:v2
           ports:
             - containerPort: 3000
           env:
